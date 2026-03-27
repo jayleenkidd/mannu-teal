@@ -1,0 +1,193 @@
+import type { Lang } from './translations';
+
+export interface Destination {
+  id: string;
+  name: Record<Lang, string>;
+  region: string;
+  regionLabel: Record<Lang, string>;
+  image: string;
+  description: Record<Lang, string>;
+  isPilgrimage?: boolean;
+}
+
+export const regions = [
+  { id: 'all', label: { en: 'All Regions', hi: 'सभी क्षेत्र' } },
+  { id: 'delhi', label: { en: 'Delhi & NCR', hi: 'दिल्ली और NCR' } },
+  { id: 'up', label: { en: 'Uttar Pradesh', hi: 'उत्तर प्रदेश' } },
+  { id: 'rajasthan', label: { en: 'Rajasthan', hi: 'राजस्थान' } },
+  { id: 'uttarakhand', label: { en: 'Uttarakhand', hi: 'उत्तराखंड' } },
+  { id: 'hp', label: { en: 'Himachal Pradesh', hi: 'हिमाचल प्रदेश' } },
+  { id: 'punjab', label: { en: 'Punjab', hi: 'पंजाब' } },
+];
+
+export const destinations: Destination[] = [
+  {
+    id: 'delhi',
+    name: { en: 'Delhi', hi: 'दिल्ली' },
+    region: 'delhi',
+    regionLabel: { en: 'Delhi & NCR', hi: 'दिल्ली और NCR' },
+    image: 'https://images.pexels.com/photos/789750/pexels-photo-789750.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Capital city with rich history, monuments, and vibrant culture', hi: 'समृद्ध इतिहास, स्मारकों और जीवंत संस्कृति वाली राजधानी' },
+  },
+  {
+    id: 'agra',
+    name: { en: 'Agra', hi: 'आगरा' },
+    region: 'up',
+    regionLabel: { en: 'Uttar Pradesh', hi: 'उत्तर प्रदेश' },
+    image: 'https://images.pexels.com/photos/1603650/pexels-photo-1603650.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Home to the iconic Taj Mahal and Mughal heritage', hi: 'प्रतिष्ठित ताज महल और मुगल विरासत का घर' },
+  },
+  {
+    id: 'vrindavan',
+    name: { en: 'Vrindavan', hi: 'वृंदावन' },
+    region: 'up',
+    regionLabel: { en: 'Uttar Pradesh', hi: 'उत्तर प्रदेश' },
+    image: 'https://images.pexels.com/photos/2161467/pexels-photo-2161467.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Sacred city of Lord Krishna with ancient temples', hi: 'प्राचीन मंदिरों के साथ भगवान कृष्ण की पवित्र नगरी' },
+    isPilgrimage: true,
+  },
+  {
+    id: 'lucknow',
+    name: { en: 'Lucknow', hi: 'लखनऊ' },
+    region: 'up',
+    regionLabel: { en: 'Uttar Pradesh', hi: 'उत्तर प्रदेश' },
+    image: 'https://images.pexels.com/photos/3581368/pexels-photo-3581368.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'City of Nawabs, famous for its cuisine and hospitality', hi: 'नवाबों का शहर, अपने व्यंजन और मेहमानवाज़ी के लिए प्रसिद्ध' },
+  },
+  {
+    id: 'varanasi',
+    name: { en: 'Varanasi (Banaras)', hi: 'वाराणसी (बनारस)' },
+    region: 'up',
+    regionLabel: { en: 'Uttar Pradesh', hi: 'उत्तर प्रदेश' },
+    image: 'https://images.pexels.com/photos/5458388/pexels-photo-5458388.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Oldest living city, spiritual capital of India on the Ganges', hi: 'गंगा किनारे बसा सबसे पुराना जीवित शहर, भारत की आध्यात्मिक राजधानी' },
+    isPilgrimage: true,
+  },
+  {
+    id: 'prayagraj',
+    name: { en: 'Prayagraj', hi: 'प्रयागराज' },
+    region: 'up',
+    regionLabel: { en: 'Uttar Pradesh', hi: 'उत्तर प्रदेश' },
+    image: 'https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Holy city at the confluence of Ganga, Yamuna and Saraswati', hi: 'गंगा, यमुना और सरस्वती के संगम पर स्थित पवित्र नगर' },
+    isPilgrimage: true,
+  },
+  {
+    id: 'ayodhya',
+    name: { en: 'Ayodhya', hi: 'अयोध्या' },
+    region: 'up',
+    regionLabel: { en: 'Uttar Pradesh', hi: 'उत्तर प्रदेश' },
+    image: 'https://images.pexels.com/photos/2161467/pexels-photo-2161467.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Birthplace of Lord Ram, home to the grand Ram Mandir', hi: 'भगवान राम की जन्मभूमि, भव्य राम मंदिर का घर' },
+    isPilgrimage: true,
+  },
+  {
+    id: 'jaipur',
+    name: { en: 'Jaipur', hi: 'जयपुर' },
+    region: 'rajasthan',
+    regionLabel: { en: 'Rajasthan', hi: 'राजस्थान' },
+    image: 'https://images.pexels.com/photos/3581368/pexels-photo-3581368.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'The Pink City, known for majestic forts and palaces', hi: 'गुलाबी शहर, भव्य किलों और महलों के लिए प्रसिद्ध' },
+  },
+  {
+    id: 'udaipur',
+    name: { en: 'Udaipur', hi: 'उदयपुर' },
+    region: 'rajasthan',
+    regionLabel: { en: 'Rajasthan', hi: 'राजस्थान' },
+    image: 'https://images.pexels.com/photos/1603650/pexels-photo-1603650.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'City of Lakes, known for romantic palaces and scenic beauty', hi: 'झीलों का शहर, रोमांटिक महलों और प्राकृतिक सुंदरता के लिए प्रसिद्ध' },
+  },
+  {
+    id: 'jodhpur',
+    name: { en: 'Jodhpur', hi: 'जोधपुर' },
+    region: 'rajasthan',
+    regionLabel: { en: 'Rajasthan', hi: 'राजस्थान' },
+    image: 'https://images.pexels.com/photos/3581368/pexels-photo-3581368.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'The Blue City, famous for Mehrangarh Fort', hi: 'नीला शहर, मेहरानगढ़ किले के लिए प्रसिद्ध' },
+  },
+  {
+    id: 'salasar',
+    name: { en: 'Salasar Balaji', hi: 'सालासर बालाजी' },
+    region: 'rajasthan',
+    regionLabel: { en: 'Rajasthan', hi: 'राजस्थान' },
+    image: 'https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Famous Hanuman temple, major pilgrimage destination', hi: 'प्रसिद्ध हनुमान मंदिर, प्रमुख तीर्थ स्थल' },
+    isPilgrimage: true,
+  },
+  {
+    id: 'khatu-shyam',
+    name: { en: 'Khatu Shyam', hi: 'खाटू श्याम' },
+    region: 'rajasthan',
+    regionLabel: { en: 'Rajasthan', hi: 'राजस्थान' },
+    image: 'https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Sacred temple of Khatu Shyam Ji in Rajasthan', hi: 'राजस्थान में खाटू श्याम जी का पवित्र मंदिर' },
+    isPilgrimage: true,
+  },
+  {
+    id: 'haridwar',
+    name: { en: 'Haridwar', hi: 'हरिद्वार' },
+    region: 'uttarakhand',
+    regionLabel: { en: 'Uttarakhand', hi: 'उत्तराखंड' },
+    image: 'https://images.pexels.com/photos/5458388/pexels-photo-5458388.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Gateway to the Gods, famous for Ganga Aarti at Har Ki Pauri', hi: 'देवभूमि का द्वार, हर की पौड़ी पर गंगा आरती के लिए प्रसिद्ध' },
+    isPilgrimage: true,
+  },
+  {
+    id: 'rishikesh',
+    name: { en: 'Rishikesh', hi: 'ऋषिकेश' },
+    region: 'uttarakhand',
+    regionLabel: { en: 'Uttarakhand', hi: 'उत्तराखंड' },
+    image: 'https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Yoga capital of the world on the banks of the Ganges', hi: 'गंगा तट पर स्थित विश्व की योग राजधानी' },
+    isPilgrimage: true,
+  },
+  {
+    id: 'nainital',
+    name: { en: 'Nainital', hi: 'नैनीताल' },
+    region: 'uttarakhand',
+    regionLabel: { en: 'Uttarakhand', hi: 'उत्तराखंड' },
+    image: 'https://images.pexels.com/photos/2132180/pexels-photo-2132180.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Beautiful lake city in the Kumaon hills', hi: 'कुमाऊं पहाड़ियों में सुंदर झील शहर' },
+  },
+  {
+    id: 'mussoorie',
+    name: { en: 'Mussoorie', hi: 'मसूरी' },
+    region: 'uttarakhand',
+    regionLabel: { en: 'Uttarakhand', hi: 'उत्तराखंड' },
+    image: 'https://images.pexels.com/photos/2132180/pexels-photo-2132180.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Queen of Hills, popular hill station near Dehradun', hi: 'पहाड़ों की रानी, देहरादून के पास लोकप्रिय हिल स्टेशन' },
+  },
+  {
+    id: 'shimla',
+    name: { en: 'Shimla', hi: 'शिमला' },
+    region: 'hp',
+    regionLabel: { en: 'Himachal Pradesh', hi: 'हिमाचल प्रदेश' },
+    image: 'https://images.pexels.com/photos/2132180/pexels-photo-2132180.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Former summer capital with stunning mountain views', hi: 'शानदार पर्वतीय दृश्यों के साथ पूर्व ग्रीष्मकालीन राजधानी' },
+  },
+  {
+    id: 'manali',
+    name: { en: 'Manali', hi: 'मनाली' },
+    region: 'hp',
+    regionLabel: { en: 'Himachal Pradesh', hi: 'हिमाचल प्रदेश' },
+    image: 'https://images.pexels.com/photos/2132180/pexels-photo-2132180.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Adventure paradise with snow-capped mountains and valleys', hi: 'बर्फीली चोटियों और घाटियों के साथ रोमांच का स्वर्ग' },
+  },
+  {
+    id: 'amritsar',
+    name: { en: 'Amritsar', hi: 'अमृतसर' },
+    region: 'punjab',
+    regionLabel: { en: 'Punjab', hi: 'पंजाब' },
+    image: 'https://images.pexels.com/photos/2614818/pexels-photo-2614818.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'Home to the Golden Temple, spiritual center of Sikhism', hi: 'स्वर्ण मंदिर का घर, सिख धर्म का आध्यात्मिक केंद्र' },
+    isPilgrimage: true,
+  },
+  {
+    id: 'chandigarh',
+    name: { en: 'Chandigarh', hi: 'चंडीगढ़' },
+    region: 'punjab',
+    regionLabel: { en: 'Punjab', hi: 'पंजाब' },
+    image: 'https://images.pexels.com/photos/789750/pexels-photo-789750.jpeg?auto=compress&cs=tinysrgb&w=600',
+    description: { en: 'The City Beautiful, planned city with modern architecture', hi: 'द सिटी ब्यूटीफुल, आधुनिक वास्तुकला वाला नियोजित शहर' },
+  },
+];
